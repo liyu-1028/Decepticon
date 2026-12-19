@@ -3,8 +3,16 @@
 The canonical vocabulary of Decepticon as used by its documentation and code.
 Each term is defined once, in the words the project itself uses; the "aliases
 to avoid" column lists words that occur in the repository but must not be used
-as if they meant the same concept. Sources are given so that a definition can
-be checked against its contract rather than remembered.
+as if they meant the same concept.
+
+Primary sources: [extension contract](docs/design/extension-contract.md) and
+[workflow authoring](docs/design/workflow-authoring.md) for the extension
+layers; [engagement session contract](docs/design/engagement-session-contract.md),
+[RoE provisioning](docs/roe-provisioning.md) and [agents](docs/agents.md) for
+the execution lifecycle, roles and middleware slots;
+[Plan workflow](docs/design/planning-workflow.md) for planning;
+[RELEASE.md](RELEASE.md) and [CI workflow](.github/workflows/ci.yml) for the
+release, CI and verification terms.
 
 ## Capability and extension layers
 
