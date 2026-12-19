@@ -34,7 +34,9 @@ Before extending agents, skills, workflows or client adapters, read
 [the extension contract](docs/design/extension-contract.md). Keep stable capability
 cores, reusable SKILL.md knowledge, per-process WORKFLOW.md contracts and trusted
 client launch/authorization adapters separate. Preserve immutable workflow pins,
-OPPLAN ownership and optional explicit Plan mode.
+OPPLAN ownership and optional explicit Plan mode. Use
+[the ubiquitous language](UBIQUITOUS_LANGUAGE.md) for the canonical name of each
+domain concept and for the aliases that must not be used interchangeably.
 
 # OSS release policy
 
